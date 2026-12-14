@@ -248,14 +248,35 @@ footer {
 }
 
 @media (min-width: 40rem) {
+  /* Foto a la izquierda, texto y tiendas a la derecha */
   .gift-wide {
-    grid-column: span 2;
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    grid-template-rows: auto auto 1fr;
+    column-gap: 1.5rem;
   }
 
   .gift-wide img {
-    aspect-ratio: auto;
-    flex: 1 1 14rem;
-    min-height: 0;
+    grid-row: 1 / -1;
+  }
+
+  .gift-wide h3 {
+    margin-top: 0;
+  }
+
+  .gift-wide .price {
+    right: auto;
+    left: 1.5rem;
+  }
+
+  .gift-wide .stores {
+    flex-direction: column;
+    align-self: end;
+  }
+
+  .gift-wide .stores a {
+    flex: none;
   }
 }
 
