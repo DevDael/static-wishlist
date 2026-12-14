@@ -6,6 +6,22 @@
   --paper: #fff;
   --ink: #14261f;
   --muted: #52655d;
+  --heading: var(--pine);
+  --button: var(--ribbon);
+  --button-ink: #fff;
+  color-scheme: light;
+}
+
+/* Variante Nochebuena, activada con el interruptor */
+:root:has(#night:checked) {
+  --snow: #0f1633;
+  --paper: #1b2450;
+  --ink: #f4f1ff;
+  --muted: #b9bfe0;
+  --heading: var(--gold);
+  --button: var(--gold);
+  --button-ink: #1b1400;
+  color-scheme: dark;
 }
 
 *,
@@ -51,7 +67,7 @@ a {
   position: relative;
   min-height: 22rem;
   padding: 3rem max(1.25rem, (100% - 68rem) / 2) 7rem;
-  color: var(--paper);
+  color: #fff;
   background:
     /* cinta vertical y horizontal */
     linear-gradient(90deg, transparent calc(var(--ribbon-x) - 1.4rem), var(--ribbon) 0 calc(var(--ribbon-x) + 1.4rem), transparent 0),
@@ -98,15 +114,15 @@ nav {
 
 nav a {
   padding: 0.5rem 1rem;
-  border: 2px solid var(--pine);
+  border: 2px solid var(--heading);
   border-radius: 99px;
-  color: var(--pine);
+  color: var(--heading);
   font-weight: 600;
   text-decoration: none;
 }
 
 nav a:hover {
-  background: var(--pine);
+  background: var(--heading);
   color: var(--paper);
 }
 
@@ -125,12 +141,12 @@ section {
 h2 {
   margin: 0 0 1.25rem;
   font-size: 1.75rem;
-  color: var(--pine);
+  color: var(--heading);
 }
 
 .gifts {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
   gap: 1.25rem;
   margin: 0;
   padding: 0;
@@ -158,6 +174,8 @@ h2 {
   width: 100%;
   aspect-ratio: 1;
   object-fit: contain;
+  background: #fff;
+  border-radius: 8px;
 }
 
 .gift h3 {
@@ -175,15 +193,15 @@ h2 {
   margin-top: auto;
   padding: 0.65rem 1rem;
   border-radius: 8px;
-  background: var(--ribbon);
-  color: var(--paper);
+  background: var(--button);
+  color: var(--button-ink);
   font-weight: 600;
   text-align: center;
   text-decoration: none;
 }
 
-/* Toda la tarjeta es clicable */
-.gift a::after {
+/* Con un solo enlace, toda la tarjeta es clicable */
+.gift > a::after {
   content: "";
   position: absolute;
   inset: 0;
@@ -195,12 +213,106 @@ footer {
   color: var(--muted);
 }
 
+/* Piano: tarjeta destacada con varias tiendas */
+
+.stores {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+.stores a {
+  flex: 1 1 10rem;
+}
+
+.gift-wide img {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: 70% center;
+}
+
+@media (min-width: 40rem) {
+  .gift-wide {
+    grid-column: span 2;
+  }
+
+  .gift-wide img {
+    aspect-ratio: auto;
+    flex: 1 1 14rem;
+    min-height: 0;
+  }
+}
+
+/* Interruptor de modo noche */
+
+.switch {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: auto;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.switch input {
+  appearance: none;
+  width: 2.75rem;
+  height: 1.5rem;
+  margin: 0;
+  border-radius: 99px;
+  background: radial-gradient(circle closest-side, #fff 75%, transparent 80%) left / 1.5rem 100% no-repeat #6b7d75;
+  cursor: pointer;
+  transition: background-position 0.2s;
+}
+
+.switch input:checked {
+  background-color: #c8102e;
+  background-position: right;
+}
+
+/* Cabecera nocturna: guirnalda, estrellas y velitas */
+
+:root:has(#night:checked) .wrap {
+  background:
+    radial-gradient(circle, #fff 1px, transparent 2px) 10px 20px / 97px 83px,
+    radial-gradient(circle, #ffe9a8 1px, transparent 2px) 50px 60px / 131px 109px,
+    linear-gradient(#070b1f, #1b2450);
+}
+
+:root:has(#night:checked) .wrap::before,
+:root:has(#night:checked) .wrap::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  height: 60px;
+}
+
+:root:has(#night:checked) .wrap::before {
+  top: 0;
+  background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='60'><path d='M0 4Q80 44 160 4' fill='none' stroke='%235f8f6f' stroke-width='2'/><circle cx='30' cy='22' r='7' fill='%23ff5a5f'/><circle cx='80' cy='31' r='7' fill='%23f2c14e'/><circle cx='130' cy='22' r='7' fill='%234fc3f7'/></svg>") repeat-x;
+}
+
+:root:has(#night:checked) .wrap::after {
+  bottom: 0;
+  background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='90' height='60'><circle cx='45' cy='18' r='16' fill='%23ffb347' opacity='.25'/><path d='M45 6c9 11 7 20 0 20s-9-9 0-20z' fill='%23ffd36b'/><rect x='38' y='28' width='14' height='32' rx='2' fill='%23f4f1ff'/></svg>") repeat-x;
+}
+
+:root:has(#night:checked) .bow {
+  display: none;
+}
+
+:root:has(#night:checked) .wrap-text {
+  max-width: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
 
-  .gift {
+  .gift,
+  .switch input {
     transition: none;
   }
 }

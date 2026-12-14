@@ -3,6 +3,7 @@
 Ejemplo **estático** de una lista de regalos de Navidad hecha con **HTML y CSS**, pensado para mostrar una lista fija de regalos ya definidos.
 
 - Sin JavaScript.
+- Modo noche (Nochebuena) con un interruptor hecho solo con CSS.
 - Sin formularios.
 - Sin almacenamiento (`localStorage`).
 - Solo muestra las tarjetas de regalos con:
