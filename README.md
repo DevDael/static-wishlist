@@ -17,7 +17,9 @@ Esta versión es ideal como:
 - Mini landing de regalos navideños.
 - Demostración de tarjetas de producto estáticas.
 
-Proyecto creado por **Daniel Ocampo** ([@DOPlay1](https://github.com/DOPlay1)).
+**Ver en línea:** <https://devdael.github.io/static-wishlist/>
+
+Proyecto creado por **Daniel Ocampo** ([@DevDael](https://github.com/DevDael)).
 
 ---
 

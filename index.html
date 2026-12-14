@@ -2,321 +2,133 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
-  <title>🎄 Lista de regalos de Navidad 🎄</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lista de Navidad de Daniel 🎁</title>
   <meta name="author" content="Daniel Ocampo" />
-  <meta
-    name="description"
-    content="Lista de regalos navideños, con enlaces a cada regalo."
-  />
+  <meta name="description" content="Ideas de regalo para Daniel, con enlace a cada tienda." />
+  <meta property="og:title" content="Lista de Navidad de Daniel 🎁" />
+  <meta property="og:description" content="Ideas de regalo, con enlace a cada tienda." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Young+Serif&display=swap" />
   <link rel="stylesheet" href="styles/main.css" />
 </head>
 <body>
-  <header class="header">
-    <div class="header-content">
-      <h1>🎄 Lista de regalos de Navidad 🎄</h1>
-      <p>
-        Lista de regalos navideños. Cada tarjeta muestra la imagen del regalo
-        y un enlace para ver más detalles.
-      </p>
+  <header class="wrap">
+    <div class="wrap-text">
+      <h1>Lista de Navidad de Daniel</h1>
+      <p>11 ideas por si no sabes qué regalarme. Cada una te lleva a la tienda.</p>
     </div>
+    <svg class="bow" viewBox="0 0 160 120" aria-hidden="true">
+      <path d="M72 58 40 112l-4-22-22 2 38-42zM88 58l32 54 4-22 22 2-38-42z" fill="#9d0b24" />
+      <path d="M80 50C60 14 16 2 10 30s36 34 70 20zm0 0c20-36 64-48 70-20s-36 34-70 20z" fill="#c8102e" />
+      <path d="M74 46C58 28 30 18 28 32s24 18 46 14zm12 0c16-18 44-28 46-14s-24 18-46 14z" fill="#7d081c" />
+      <rect x="66" y="36" width="28" height="28" rx="9" fill="#e0213f" />
+    </svg>
   </header>
 
-  <main class="main">
-    <!-- En la versión estática solo usamos un panel: la lista -->
-    <section class="panel">
-      <div class="panel-header">
-        <h2>Regalos</h2>
-      </div>
+  <nav aria-label="Categorías">
+    <a href="#tecnologia">Tecnología y juegos</a>
+    <a href="#musica">Música</a>
+    <a href="#libros">Libros</a>
+    <a href="#dia-a-dia">Para el día a día</a>
+  </nav>
 
-      <div class="gift-list">
-        <!-- REGALO 1 -->
-        <article class="gift-card">
-          <div class="gift-image-wrapper">
-            <img
-              class="gift-image"
-              src="https://m.media-amazon.com/images/I/71fCzs8cCRL._AC_SL1500_.jpg"
-              alt="Raspberry Pi 5 de 16Gb"
-            />
-          </div>
-          <h3 class="gift-name">Raspberry Pi 5 de 16Gb</h3>
-          <p class="gift-description">
-            Ideal para la realización de proyectos personales para proteger el código fuente, también para usar una
-              partición como NAS (Sistema de almacenamiento privado en la nube), VPN privada, servidor web y automatizador.
-          </p>
-          <div class="gift-actions">
-            <a
-              class="link"
-              href="https://www.amazon.com/-/es/RasTech-Raspberry-enfriador-destornillador-incluida/dp/B0F6K1X38W/ref=sr_1_3?__mk_es_US=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=12XVPVSEPVIB0&dib=eyJ2IjoiMSJ9.441p4HjCS6HlUYAeieQEnSCLbPJywJjkc89a-9NjgkdkP089FR2ZD2skhIIwGGW4Vwap1EW5Hu0KEwMRronqarHFxDvOi-Qj4mEizIfMBeuDnJH5L4KflIeIUMbXtdlaoUtEw3At1F6bvfV5TSu4DBWxiiigbE2gAYD_G062d8vGGQde2wyzBSSWTRl7gSsJPDwYLmG5zypvkAGkuCy-As0QrRQjNKz_tHPpixOBolc.5mHaB9MqLgnXWXjACINpj6fVdAI8CBZ9pZkpA-tx-O4&dib_tag=se&keywords=raspberry+pi+5+16gb&qid=1766355195&sprefix=raspberry+pi+5+16gb%2Caps%2C231&sr=8-3"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Ver regalo
-            </a>
-          </div>
-        </article>
+  <main>
+    <section id="tecnologia">
+      <h2>Tecnología y juegos</h2>
+      <ul class="gifts">
+        <li class="gift">
+          <img src="https://m.media-amazon.com/images/I/71fCzs8cCRL._AC_SL1500_.jpg" alt="" loading="lazy" />
+          <h3>Raspberry Pi 5 de 16 GB</h3>
+          <p>Para proyectos personales que protejan el código fuente, y con una partición como NAS (nube privada en casa), VPN, servidor web y automatizador.</p>
+          <a href="https://www.amazon.com/-/es/RasTech-Raspberry-enfriador-destornillador-incluida/dp/B0F6K1X38W/ref=sr_1_3?__mk_es_US=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=12XVPVSEPVIB0&dib=eyJ2IjoiMSJ9.441p4HjCS6HlUYAeieQEnSCLbPJywJjkc89a-9NjgkdkP089FR2ZD2skhIIwGGW4Vwap1EW5Hu0KEwMRronqarHFxDvOi-Qj4mEizIfMBeuDnJH5L4KflIeIUMbXtdlaoUtEw3At1F6bvfV5TSu4DBWxiiigbE2gAYD_G062d8vGGQde2wyzBSSWTRl7gSsJPDwYLmG5zypvkAGkuCy-As0QrRQjNKz_tHPpixOBolc.5mHaB9MqLgnXWXjACINpj6fVdAI8CBZ9pZkpA-tx-O4&dib_tag=se&keywords=raspberry+pi+5+16gb&qid=1766355195&sprefix=raspberry+pi+5+16gb%2Caps%2C231&sr=8-3" target="_blank" rel="noopener noreferrer">Ver en Amazon</a>
+        </li>
+        <li class="gift">
+          <img src="https://http2.mlstatic.com/D_NQ_NP_2X_801242-MLA99936966845_112025-F.webp" alt="" loading="lazy" />
+          <h3>Simulador Logitech G923</h3>
+          <p>Volante y pedales para jugar y transmitir.</p>
+          <a href="https://www.mercadolibre.com.co/simulador-logitech-g-g923-volante-y-pedales-pc-y-xbox/p/MCO20544931?pdp_filters=item_id%3AMCO2757847042#polycard_client=wishlist&wid=MCO2757847042&sid=bookmarks" target="_blank" rel="noopener noreferrer">Ver en Mercado Libre</a>
+        </li>
+        <li class="gift">
+          <img src="https://http2.mlstatic.com/D_NQ_NP_2X_751635-MLA100481225766_122025-F.webp" alt="" loading="lazy" />
+          <h3>Mini proyector</h3>
+          <p>Para ver partidos y películas en la sala sin estar sacando el televisor. Además, es portátil.</p>
+          <a href="https://www.mercadolibre.com.co/proyector-mini-fika-proyectores-b2-blanco/p/MCO55309135?pdp_filters=item_id%3AMCO2145076630#polycard_client=wishlist&wid=MCO2145076630&sid=bookmarks" target="_blank" rel="noopener noreferrer">Ver en Mercado Libre</a>
+        </li>
+        <li class="gift">
+          <img src="https://http2.mlstatic.com/D_NQ_NP_2X_745055-MLA99518581216_112025-F.webp" alt="" loading="lazy" />
+          <h3>Cámara instantánea</h3>
+          <p>Fujifilm Instax Mini 12, con papel para la cámara.</p>
+          <a href="https://www.mercadolibre.com.co/camara-fujifilm-instax-mini-12/p/MCO23076923#reviews" target="_blank" rel="noopener noreferrer">Ver en Mercado Libre</a>
+        </li>
+      </ul>
+    </section>
 
-        <!-- REGALO 2 -->
-        <article class="gift-card">
-          <div class="gift-image-wrapper">
-            <img
-              class="gift-image"
-              src="https://www.pianosbogota.com/wp-content/uploads/2018/11/PIANO-CASIO-CELVIANO-AP-270.jpg"
-              alt="Libro de fantasía"
-            />
-          </div>
-          <h3 class="gift-name">Casio Celviano AP-270</h3>
-          <p class="gift-description">
-            Piano/Clavinova.
-          </p>
-          <div class="gift-actions">
-            <a
-              class="link"
-              href="https://www.pianosbogota.com/product/piano-digital-casio-celviano-ap-270/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Ver regalo
-            </a>
-          </div>
-        </article>
+    <section id="musica">
+      <h2>Música</h2>
+      <ul class="gifts">
+        <li class="gift">
+          <img src="https://www.pianosbogota.com/wp-content/uploads/2026/06/piano_digital_casio_celviano_ap_270_bogota_colombia_1_.webp" alt="" loading="lazy" />
+          <h3>Casio Celviano AP-270</h3>
+          <p>Piano digital, tipo Clavinova.</p>
+          <a href="https://www.pianosbogota.com/product/piano-digital-casio-celviano-ap-270/" target="_blank" rel="noopener noreferrer">Ver en Pianos Bogotá</a>
+        </li>
+        <li class="gift">
+          <img src="https://m.media-amazon.com/images/I/61EEPp7bbGL._AC_SL1500_.jpg" alt="" loading="lazy" />
+          <h3>Tocadiscos</h3>
+          <p>Tocadiscos vintage con altavoces.</p>
+          <a href="https://www.amazon.com/-/es/transmisi%C3%B3n-reproductores-velocidades-reproducci%C3%B3n-inal%C3%A1mbrica/dp/B0CSSCZ9G6/ref=sr_1_20?crid=GV29QWLNSF1X&dib=eyJ2IjoiMSJ9.qqH01K3JhC3areHSrsCZtVgdOgJq46k3mBHy_A2Z1lYr-6mCgQIMqJDstXEWb9lQdWnKpJs9O1lyf238ulQZ61gnwIKudrm6dcH1vZ6dpv9X1aq1zvUltE7pHP804ghdu8M6eTFaAtLDlExxDg60w5xhfh8LolXnnj6XdtxER8QNl4fXVtCDGwZaLsEj40fAvQxR8d7FTlKtbSyLxQG3b2XZyhzljt-U5DgZgAvdFNA._43TXS2svRqxUV-sqKPCTVX40rjvsBLRMreofR88SBE&dib_tag=se&keywords=tocadiscos&qid=1766361433&sprefix=tocadi%2Caps%2C950&sr=8-20&th=1" target="_blank" rel="noopener noreferrer">Ver en Amazon</a>
+        </li>
+        <li class="gift">
+          <img src="https://http2.mlstatic.com/D_NQ_NP_2X_888993-MCO91063240250_092025-F.webp" alt="" loading="lazy" />
+          <h3>Galaxy Buds3 Pro 1:1</h3>
+          <p>Réplica 1:1 de los audífonos Galaxy Buds3 Pro.</p>
+          <a href="https://articulo.mercadolibre.com.co/MCO-1660648311-audifonos-inalambricos-oem-11-compatibles-galaxy-buds3-pro-_JM?searchVariation=185109560978#polycard_client=wishlist" target="_blank" rel="noopener noreferrer">Ver en Mercado Libre</a>
+        </li>
+      </ul>
+    </section>
 
-        <!-- REGALO 3 -->
-        <article class="gift-card">
-          <div class="gift-image-wrapper">
-            <img
-              class="gift-image"
-              src="https://panamericana.vtexassets.com/arquivos/ids/621087/Los-juegos-del-hambre-5--amanecer-en-la-cosecha.jpg?v=638978886692330000"
-              alt="Libro: Los Juegos Del Hambre"
-            />
-          </div>
-          <h3 class="gift-name">Libro: Los Juegos del Hambre Amanecer en la cosecha</h3>
-          <p class="gift-description">
-            Libro Los Juegos Del Hambre: Amanecer en la Cosecha.
-          </p>
-          <div class="gift-actions">
-            <a
-              class="link"
-              href="https://www.mercadolibre.com.co/libro-los-juegos-del-hambre-5-amanecer-en-la-cosecha-de-suzanne-collins-editorial-molino-tapa-dura/p/MCO61757185#polycard_client=search-nordic&search_layout=grid&position=2&type=product&tracking_id=e9ffac97-d066-4ce7-a0df-d0e7d49da145&wid=MCO1748910211&sid=search"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Ver regalo
-            </a>
-          </div>
-        </article>
+    <section id="libros">
+      <h2>Libros</h2>
+      <ul class="gifts">
+        <li class="gift">
+          <img src="https://panamericana.vtexassets.com/arquivos/ids/621087/Los-juegos-del-hambre-5--amanecer-en-la-cosecha.jpg?v=638978886692330000" alt="" loading="lazy" />
+          <h3>Amanecer en la cosecha</h3>
+          <p>De la saga Los juegos del hambre, de Suzanne Collins.</p>
+          <a href="https://www.mercadolibre.com.co/libro-los-juegos-del-hambre-5-amanecer-en-la-cosecha-de-suzanne-collins-editorial-molino-tapa-dura/p/MCO61757185#polycard_client=search-nordic&search_layout=grid&position=2&type=product&tracking_id=e9ffac97-d066-4ce7-a0df-d0e7d49da145&wid=MCO1748910211&sid=search" target="_blank" rel="noopener noreferrer">Ver en Mercado Libre</a>
+        </li>
+        <li class="gift">
+          <img src="https://http2.mlstatic.com/D_NQ_NP_2X_831919-MLA80765379430_112024-F.webp" alt="" loading="lazy" />
+          <h3>Colección Harry Potter</h3>
+          <p>Edición Slytherin, o Gryffindor si la encuentran jaja.</p>
+          <a href="https://www.mercadolibre.com.co/estuche-harry-potter-slytherin-edicion-limitada-de-rowling-j-k-vol-1-editorial-salamandra-bolsillo-tapa-blanda-edicion-1-en-espanol-2024/p/MCO44088500#polycard_client=search-nordic&search_layout=grid&position=7&type=product&tracking_id=9bd98ac4-17df-4ba6-88cf-20edb90de125&wid=MCO2857434538&sid=search" target="_blank" rel="noopener noreferrer">Ver en Mercado Libre</a>
+        </li>
+      </ul>
+    </section>
 
-        <!-- REGALO 4 -->
-        <article class="gift-card">
-          <div class="gift-image-wrapper">
-            <img
-              class="gift-image"
-              src="https://http2.mlstatic.com/D_NQ_NP_2X_831919-MLA80765379430_112024-F.webp"
-              alt="Reloj inteligente"
-            />
-          </div>
-          <h3 class="gift-name">Colección Harry Potter edición Slytherin</h3>
-          <p class="gift-description">
-            Colección de libros Harry Potter, edición Slytherin o Gryffindor si la encuentran jaja.
-          </p>
-          <div class="gift-actions">
-            <a
-              class="link"
-              href="https://www.mercadolibre.com.co/estuche-harry-potter-slytherin-edicion-limitada-de-rowling-j-k-vol-1-editorial-salamandra-bolsillo-tapa-blanda-edicion-1-en-espanol-2024/p/MCO44088500#polycard_client=search-nordic&search_layout=grid&position=7&type=product&tracking_id=9bd98ac4-17df-4ba6-88cf-20edb90de125&wid=MCO2857434538&sid=search"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Ver regalo
-            </a>
-          </div>
-        </article>
-
-        <!-- REGALO 5 -->
-        <article class="gift-card">
-          <div class="gift-image-wrapper">
-            <img
-              class="gift-image"
-              src="https://http2.mlstatic.com/D_NQ_NP_2X_837325-MLA99998618155_112025-F.webp"
-              alt="Reloj inteligente"
-            />
-          </div>
-          <h3 class="gift-name">Luces para Bicicleta</h3>
-          <p class="gift-description">
-            Luz delantera y trasera para la Bicicleta, si se les pegan los guardabarros no me quejo.
-          </p>
-          <div class="gift-actions">
-            <a
-              class="link"
-              href="https://www.mercadolibre.com.co/luz-led-bicicleta-pakto-luz-bici-delantero-y-trasero-recargable-1200lm-usb-ipx6/p/MCO54067436#polycard_client=search-nordic&search_layout=grid&position=7&type=product&tracking_id=b791dea2-af06-4986-8ed9-e8436862fdba&wid=MCO3251415450&sid=search"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Ver regalo
-            </a>
-          </div>
-        </article>
-
-        <!-- REGALO 6 -->
-        <article class="gift-card">
-          <div class="gift-image-wrapper">
-            <img
-              class="gift-image"
-              src="https://http2.mlstatic.com/D_NQ_NP_2X_888993-MCO91063240250_092025-F.webp"
-              alt="Replica 1:1 audifonos Galaxy Buds3 Pro"
-            />
-          </div>
-          <h3 class="gift-name">Galaxy Buds3 Pro 1:1</h3>
-          <p class="gift-description">
-            Replica 1:1 audifonos Galaxy Buds3 Pro.
-          </p>
-          <div class="gift-actions">
-            <a
-              class="link"
-              href="https://articulo.mercadolibre.com.co/MCO-1660648311-audifonos-inalambricos-oem-11-compatibles-galaxy-buds3-pro-_JM?searchVariation=185109560978#polycard_client=wishlist"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Ver regalo
-            </a>
-          </div>
-        </article>
-
-        <!-- REGALO 7 -->
-        <article class="gift-card">
-          <div class="gift-image-wrapper">
-            <img
-              class="gift-image"
-              src="https://http2.mlstatic.com/D_NQ_NP_2X_869476-MLA95664593018_102025-F.webp"
-              alt="Tapete Redondo"
-            />
-          </div>
-          <h3 class="gift-name">Tapete Redondo</h3>
-          <p class="gift-description">
-            Tapete redondo de 1x1 para usar en la oficina y no rayar el piso con mi silla.
-          </p>
-          <div class="gift-actions">
-            <a
-              class="link"
-              href="https://www.mercadolibre.com.co/tapete-circular-negro-1m-x-1m-antideslizante-indomitus-protector-de-piso-para-oficina-y-living/p/MCO37651446?pdp_filters=item_id%3AMCO2460452272#polycard_client=wishlist&wid=MCO2460452272&sid=bookmarks"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Ver regalo
-            </a>
-          </div>
-        </article>
-
-        <!-- REGALO 8 -->
-        <article class="gift-card">
-          <div class="gift-image-wrapper">
-            <img
-              class="gift-image"
-              src="https://http2.mlstatic.com/D_NQ_NP_2X_751635-MLA100481225766_122025-F.webp"
-              alt="Mini Proyector"
-            />
-          </div>
-          <h3 class="gift-name">Mini Proyector</h3>
-          <p class="gift-description">
-            Mini proyector para ver los partidos y peliculas en la sala sin necesidad de estar sacando el televisor
-              además, es portatil.
-          </p>
-          <div class="gift-actions">
-            <a
-              class="link"
-              href="https://www.mercadolibre.com.co/proyector-mini-fika-proyectores-b2-blanco/p/MCO55309135?pdp_filters=item_id%3AMCO2145076630#polycard_client=wishlist&wid=MCO2145076630&sid=bookmarks"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Ver regalo
-            </a>
-          </div>
-        </article>
-
-        <!-- REGALO 9 -->
-        <article class="gift-card">
-          <div class="gift-image-wrapper">
-            <img
-              class="gift-image"
-              src="https://m.media-amazon.com/images/I/61EEPp7bbGL._AC_SL1500_.jpg"
-              alt="Toca Discos"
-            />
-          </div>
-          <h3 class="gift-name">Tocadiscos</h3>
-          <p class="gift-description">
-            Tocadiscos vintage con altavoces.
-          </p>
-          <div class="gift-actions">
-            <a
-              class="link"
-              href="https://www.amazon.com/-/es/transmisi%C3%B3n-reproductores-velocidades-reproducci%C3%B3n-inal%C3%A1mbrica/dp/B0CSSCZ9G6/ref=sr_1_20?crid=GV29QWLNSF1X&dib=eyJ2IjoiMSJ9.qqH01K3JhC3areHSrsCZtVgdOgJq46k3mBHy_A2Z1lYr-6mCgQIMqJDstXEWb9lQdWnKpJs9O1lyf238ulQZ61gnwIKudrm6dcH1vZ6dpv9X1aq1zvUltE7pHP804ghdu8M6eTFaAtLDlExxDg60w5xhfh8LolXnnj6XdtxER8QNl4fXVtCDGwZaLsEj40fAvQxR8d7FTlKtbSyLxQG3b2XZyhzljt-U5DgZgAvdFNA._43TXS2svRqxUV-sqKPCTVX40rjvsBLRMreofR88SBE&dib_tag=se&keywords=tocadiscos&qid=1766361433&sprefix=tocadi%2Caps%2C950&sr=8-20&th=1"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Ver regalo
-            </a>
-          </div>
-        </article>
-
-        <!-- REGALO 10 -->
-        <article class="gift-card">
-          <div class="gift-image-wrapper">
-            <img
-              class="gift-image"
-              src="https://http2.mlstatic.com/D_NQ_NP_2X_801242-MLA99936966845_112025-F.webp"
-              alt="Simulador Logitech G923"
-            />
-          </div>
-          <h3 class="gift-name">Simulador Logitech G923</h3>
-          <p class="gift-description">
-            Volante y Pedales Logitech G923 para jugar y transmitir
-          </p>
-          <div class="gift-actions">
-            <a
-              class="link"
-              href="https://www.mercadolibre.com.co/simulador-logitech-g-g923-volante-y-pedales-pc-y-xbox/p/MCO20544931?pdp_filters=item_id%3AMCO2757847042#polycard_client=wishlist&wid=MCO2757847042&sid=bookmarks"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Ver regalo
-            </a>
-          </div>
-        </article>
-
-        <!-- REGALO 11 -->
-        <article class="gift-card">
-          <div class="gift-image-wrapper">
-            <img
-              class="gift-image"
-              src="https://http2.mlstatic.com/D_NQ_NP_2X_745055-MLA99518581216_112025-F.webp"
-              alt="Camara Instantanea"
-            />
-          </div>
-          <h3 class="gift-name">Cámara Instantanea</h3>
-          <p class="gift-description">
-            Cámara Fujifilm Instax Mini 12 + Papel para la camara
-          </p>
-          <div class="gift-actions">
-            <a
-              class="link"
-              href="https://www.mercadolibre.com.co/camara-fujifilm-instax-mini-12/p/MCO23076923#reviews"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Ver regalo
-            </a>
-          </div>
-        </article>
-      </div>
+    <section id="dia-a-dia">
+      <h2>Para el día a día</h2>
+      <ul class="gifts">
+        <li class="gift">
+          <img src="https://http2.mlstatic.com/D_NQ_NP_2X_869476-MLA95664593018_102025-F.webp" alt="" loading="lazy" />
+          <h3>Tapete redondo</h3>
+          <p>De 1 × 1 m, para la oficina y no rayar el piso con mi silla.</p>
+          <a href="https://www.mercadolibre.com.co/tapete-circular-negro-1m-x-1m-antideslizante-indomitus-protector-de-piso-para-oficina-y-living/p/MCO37651446?pdp_filters=item_id%3AMCO2460452272#polycard_client=wishlist&wid=MCO2460452272&sid=bookmarks" target="_blank" rel="noopener noreferrer">Ver en Mercado Libre</a>
+        </li>
+        <li class="gift">
+          <img src="https://http2.mlstatic.com/D_NQ_NP_2X_837325-MLA99998618155_112025-F.webp" alt="" loading="lazy" />
+          <h3>Luces para bicicleta</h3>
+          <p>Delantera y trasera. Si se les pegan los guardabarros, no me quejo.</p>
+          <a href="https://www.mercadolibre.com.co/luz-led-bicicleta-pakto-luz-bici-delantero-y-trasero-recargable-1200lm-usb-ipx6/p/MCO54067436#polycard_client=search-nordic&search_layout=grid&position=7&type=product&tracking_id=b791dea2-af06-4986-8ed9-e8436862fdba&wid=MCO3251415450&sid=search" target="_blank" rel="noopener noreferrer">Ver en Mercado Libre</a>
+        </li>
+      </ul>
     </section>
   </main>
 
-  <footer class="footer">
-    <p>
-      Página estática de lista de regalos · Hecho con 💻 por
-      <a href="https://github.com/DOPlay1" target="_blank" rel="noopener noreferrer">
-        Daniel Ocampo (@DOPlay1)
-      </a>
-    </p>
+  <footer>
+    <p>Hecho por <a href="https://github.com/DevDael" target="_blank" rel="noopener noreferrer">Daniel Ocampo (@DevDael)</a></p>
   </footer>
 </body>
 </html>

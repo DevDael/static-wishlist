@@ -1,16 +1,11 @@
 :root {
-  --bg-body: #0f172a;
-  --bg-panel: #020617;
-  --bg-card: #020617;
-  --accent: #16a34a;
-  --accent-soft: rgba(34, 197, 94, 0.15);
-  --danger: #ef4444;
-  --text-main: #e5e7eb;
-  --text-muted: #9ca3af;
-  --border-subtle: #1f2937;
-  --radius-lg: 16px;
-  --radius-md: 10px;
-  --shadow-soft: 0 18px 45px rgba(0, 0, 0, 0.45);
+  --pine: #0e4d3a;
+  --ribbon: #c8102e;
+  --gold: #f2c14e;
+  --snow: #eef4f1;
+  --paper: #fff;
+  --ink: #14261f;
+  --muted: #52655d;
 }
 
 *,
@@ -19,250 +14,193 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   margin: 0;
-  min-height: 100vh;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  background: radial-gradient(circle at top, #1d283a 0, #020617 50%, #020617 100%);
-  color: var(--text-main);
-  display: flex;
-  flex-direction: column;
+  font: 1rem/1.55 Figtree, system-ui, sans-serif;
+  background: var(--snow);
+  color: var(--ink);
 }
 
-/* HEADER */
-
-.header {
-  padding: 24px 16px;
+h1,
+h2,
+h3 {
+  font-family: "Young Serif", Georgia, serif;
+  font-weight: 400;
+  line-height: 1.15;
+  text-wrap: balance;
 }
 
-.header-content {
-  max-width: 960px;
-  margin: 0 auto;
-  background: linear-gradient(135deg, rgba(22, 163, 74, 0.1), rgba(248, 250, 252, 0.02));
-  border-radius: 24px;
-  border: 1px solid rgba(55, 65, 81, 0.8);
-  padding: 18px 20px;
-  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.55);
+a {
+  color: inherit;
 }
 
-.header h1 {
-  margin: 0;
-  font-size: 1.8rem;
+:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
 }
 
-.header p {
-  margin: 6px 0 0;
-  color: var(--text-muted);
-}
+/* Cabecera: un regalo envuelto */
 
-/* MAIN LAYOUT */
-
-.main {
-  flex: 1;
-  max-width: 960px;
-  width: 100%;
-  padding: 0 16px 32px;
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.6fr);
-  gap: 20px;
-}
-
-@media (max-width: 768px) {
-  .main {
-    grid-template-columns: 1fr;
-  }
-}
-
-/* PANELS */
-
-.panel {
-  background: var(--bg-panel);
-  border-radius: 24px;
-  border: 1px solid rgba(31, 41, 55, 0.9);
-  padding: 16px 16px 18px;
-  box-shadow: var(--shadow-soft);
-}
-
-.panel h2 {
-  margin: 0 0 14px;
-  font-size: 1.25rem;
-}
-
-.panel-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  margin-bottom: 10px;
-}
-
-/* FORM */
-
-.gift-form {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.form-group {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-}
-
-label {
-  font-size: 0.85rem;
-}
-
-input,
-textarea {
-  border-radius: var(--radius-md);
-  border: 1px solid var(--border-subtle);
-  padding: 8px 10px;
-  font: inherit;
-  background: #020617;
-  color: var(--text-main);
-  outline: none;
-  transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
-}
-
-input:focus,
-textarea:focus {
-  border-color: var(--accent);
-  box-shadow: 0 0 0 1px rgba(22, 163, 74, 0.4);
-}
-
-textarea {
-  resize: vertical;
-}
-
-small {
-  font-size: 0.75rem;
-  color: var(--text-muted);
-}
-
-/* BUTTONS */
-
-.btn {
-  border-radius: 999px;
-  padding: 8px 14px;
-  border: 1px solid transparent;
-  cursor: pointer;
-  font: inherit;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  transition: transform 0.08s ease, box-shadow 0.08s ease, background-color 0.08s ease, border-color 0.08s ease;
-}
-
-.btn.primary {
-  background: linear-gradient(135deg, #22c55e, #15803d);
-  color: #f9fafb;
-  box-shadow: 0 12px 30px rgba(34, 197, 94, 0.35);
-}
-
-.btn.primary:hover {
-  transform: translateY(-1px);
-  box-shadow: 0 16px 40px rgba(34, 197, 94, 0.45);
-}
-
-.btn.ghost {
-  background: transparent;
-  border-color: rgba(75, 85, 99, 0.9);
-  color: var(--text-muted);
-}
-
-.btn.ghost:hover {
-  background: rgba(15, 23, 42, 0.9);
-}
-
-/* GIFT LIST */
-
-.gift-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
-  gap: 10px;
-  margin-top: 8px;
-}
-
-.gift-card {
-  background: var(--bg-card);
-  border-radius: 18px;
-  border: 1px solid rgba(31, 41, 55, 0.9);
-  padding: 10px;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.55);
-}
-
-.gift-image-wrapper {
+.wrap {
+  --ribbon-x: 82%;
+  --ribbon-y: 78%;
   position: relative;
-  border-radius: 14px;
-  overflow: hidden;
-  background: radial-gradient(circle at top, rgba(22, 163, 74, 0.3), rgba(15, 23, 42, 1));
-  aspect-ratio: 4 / 3;
+  min-height: 22rem;
+  padding: 3rem max(1.25rem, (100% - 68rem) / 2) 7rem;
+  color: var(--paper);
+  background:
+    /* cinta vertical y horizontal */
+    linear-gradient(90deg, transparent calc(var(--ribbon-x) - 1.4rem), var(--ribbon) 0 calc(var(--ribbon-x) + 1.4rem), transparent 0),
+    linear-gradient(transparent calc(var(--ribbon-y) - 1.4rem), var(--ribbon) 0 calc(var(--ribbon-y) + 1.4rem), transparent 0),
+    /* lunares del papel */
+    radial-gradient(rgb(255 255 255 / 0.14) 3px, transparent 4px) 0 0 / 34px 34px,
+    var(--pine);
 }
 
-.gift-image {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+.wrap-text {
+  max-width: 68%;
 }
 
-.gift-name {
-  font-size: 0.95rem;
+.wrap h1 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(2.1rem, 6vw, 4rem);
+}
+
+.wrap p {
   margin: 0;
+  max-width: 28rem;
+  font-size: 1.125rem;
 }
 
-.gift-description {
-  margin: 0;
-  font-size: 0.8rem;
-  color: var(--text-muted);
+.bow {
+  position: absolute;
+  left: var(--ribbon-x);
+  top: var(--ribbon-y);
+  width: clamp(7rem, 20vw, 13rem);
+  transform: translate(-50%, -42%);
+  filter: drop-shadow(0 6px 8px rgb(0 0 0 / 0.3));
 }
 
-.gift-actions {
+/* Categorías */
+
+nav {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 6px;
-  margin-top: 2px;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  max-width: 70.5rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 0;
 }
 
-.link {
-  font-size: 0.8rem;
+nav a {
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--pine);
+  border-radius: 99px;
+  color: var(--pine);
+  font-weight: 600;
   text-decoration: none;
-  color: #bbf7d0;
 }
 
-.link:hover {
-  text-decoration: underline;
+nav a:hover {
+  background: var(--pine);
+  color: var(--paper);
 }
 
-.btn-small {
-  padding: 5px 10px;
-  font-size: 0.75rem;
+/* Regalos */
+
+main {
+  max-width: 70.5rem;
+  margin: 0 auto;
+  padding: 0 1.25rem 2rem;
 }
 
-/* ESTADO VACÍO */
+section {
+  padding-top: 2.5rem;
+}
 
-.empty-state {
-  border-radius: var(--radius-md);
-  padding: 12px;
-  background: rgba(15, 23, 42, 0.9);
-  border: 1px dashed rgba(55, 65, 81, 0.9);
+h2 {
+  margin: 0 0 1.25rem;
+  font-size: 1.75rem;
+  color: var(--pine);
+}
+
+.gifts {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.gift {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  background: var(--paper);
+  border-radius: 14px;
+  box-shadow: 0 2px 10px rgb(14 77 58 / 0.1);
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.gift:hover,
+.gift:focus-within {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgb(14 77 58 / 0.2);
+}
+
+.gift img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
+.gift h3 {
+  margin: 1rem 0 0.4rem;
+  font-size: 1.2rem;
+}
+
+.gift p {
+  margin: 0 0 1rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.gift a {
+  margin-top: auto;
+  padding: 0.65rem 1rem;
+  border-radius: 8px;
+  background: var(--ribbon);
+  color: var(--paper);
+  font-weight: 600;
   text-align: center;
-  font-size: 0.85rem;
-  color: var(--text-muted);
+  text-decoration: none;
 }
 
-/* FOOTER */
+/* Toda la tarjeta es clicable */
+.gift a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
 
-.footer {
-  padding: 10px 16px 18px;
-  font-size: 0.75rem;
-  color: var(--text-muted);
+footer {
+  padding: 2rem 1.25rem;
   text-align: center;
+  color: var(--muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .gift {
+    transition: none;
+  }
 }
